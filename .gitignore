@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+ckpt/
+data/
+logs/
+results/

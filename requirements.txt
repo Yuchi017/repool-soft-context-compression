@@ -1,0 +1,11 @@
+# Python 3.11
+torch==2.8.0
+transformers==5.17.0
+peft==0.21.2
+datasets==5.0.1
+accelerate==1.15.0
+numpy
+pandas
+safetensors
+huggingface_hub
+sentencepiece
