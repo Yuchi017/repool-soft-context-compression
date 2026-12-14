@@ -1,9 +1,7 @@
-# RePool: Store Once, Allocate per Query for Soft Context Compression
+# Research code (paper under review)
 
-Research code for **RePool**, a soft context compressor for retrieval-augmented generation whose compressed store is
-written once, without the question, and can be **re-pooled at query time** to any number of vectors per passage.
-
-> Paper in preparation. This repository holds the code only; results, checkpoints and data splits will follow with the paper.
+Code accompanying a paper that is currently under review. It is shared for reference with reviewers of an application;
+please do not redistribute. Results, checkpoints and data splits will follow with the paper.
 
 ## Idea
 
